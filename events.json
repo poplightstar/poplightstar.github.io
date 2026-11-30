@@ -137,14 +137,6 @@
    "note": "Hand in Assignment 4 at the lab. Quiz 4 this week."
   },
   {
-   "mod": "SAS",
-   "title": "Class test 3 (25 min)",
-   "date": "2026-12-02",
-   "kind": "test",
-   "note": "Week 9. Assumed to be in the Wednesday morning Signals slot. Last class test.",
-   "weight": "12%"
-  },
-  {
    "mod": "DESIGN",
    "title": "Individual progress presentation (3 min)",
    "week": "2026-12-07",
@@ -152,6 +144,14 @@
    "kind": "presentation",
    "note": "Week 10 or 11.",
    "tbc": true
+  },
+  {
+   "mod": "SAS",
+   "title": "Class test 3 (25 min)",
+   "date": "2026-12-09",
+   "kind": "test",
+   "note": "Moved to week 10. Assumed to be in the Wednesday morning Signals slot. Last class test.",
+   "weight": "12%"
   },
   {
    "mod": "EN2750",
