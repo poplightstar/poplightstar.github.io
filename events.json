@@ -156,6 +156,16 @@
    "room": "2.09"
   },
   {
+   "mod": "EN2713",
+   "title": "Lab session 3",
+   "date": "2026-12-11",
+   "start": "14:00",
+   "end": "17:00",
+   "room": "E1.14",
+   "kind": "lab",
+   "reminder": "Bring your breadboard"
+  },
+  {
    "mod": "DESIGN",
    "title": "Individual progress presentation (3 min)",
    "weight": "10%",
@@ -202,14 +212,6 @@
    "note": "Practical design assessment, 20% across the PCB and CAD tasks."
   },
   {
-   "mod": "EN2713",
-   "title": "Laboratory 1 portfolio submission",
-   "week": "2027-01-11",
-   "kind": "cw",
-   "tbc": true,
-   "weight": "10%"
-  },
-  {
    "mod": "EN2712",
    "title": "Test: Synchronous machines",
    "date": "2027-01-14",
@@ -229,6 +231,16 @@
    "start": "15:10",
    "end": "17:00",
    "room": "T/2.06, T/2.08 (Trevithick)"
+  },
+  {
+   "mod": "EN2713",
+   "title": "Laboratory 1 portfolio submission",
+   "kind": "cw",
+   "weight": "10%",
+   "date": "2027-01-15",
+   "start": "16:00",
+   "room": "Online",
+   "note": "Coursework submission deadline."
   },
   {
    "mod": "EN2090",
