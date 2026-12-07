@@ -137,15 +137,6 @@
    "note": "Hand in Assignment 4 at the lab. Quiz 4 this week."
   },
   {
-   "mod": "DESIGN",
-   "title": "Individual progress presentation (3 min)",
-   "week": "2026-12-07",
-   "weight": "10%",
-   "kind": "presentation",
-   "note": "Week 10 or 11.",
-   "tbc": true
-  },
-  {
    "mod": "EN2712",
    "title": "Lab",
    "date": "2026-12-08",
@@ -163,6 +154,15 @@
    "weight": "12%",
    "start": "09:00",
    "room": "2.09"
+  },
+  {
+   "mod": "DESIGN",
+   "title": "Individual progress presentation (3 min)",
+   "weight": "10%",
+   "kind": "presentation",
+   "note": "3 minutes each.",
+   "date": "2026-12-15",
+   "start": "10:00"
   },
   {
    "mod": "EN2713",
@@ -202,15 +202,6 @@
    "note": "Practical design assessment, 20% across the PCB and CAD tasks."
   },
   {
-   "mod": "EN2750",
-   "title": "C++ programming test",
-   "week": "2027-01-11",
-   "weight": "80%",
-   "kind": "exam",
-   "note": "In the lab, week 12. Design, write, test and debug a program from scratch. If it's the usual Wednesday lab slot, it's 13 Jan, 10:00 to 11:50.",
-   "tbc": true
-  },
-  {
    "mod": "EN2713",
    "title": "Laboratory 1 portfolio submission",
    "week": "2027-01-11",
@@ -222,20 +213,44 @@
    "mod": "EN2712",
    "title": "Test: Synchronous machines",
    "date": "2027-01-14",
-   "start": "13:10",
+   "start": "14:10",
    "kind": "test",
-   "end": "14:00",
-   "room": "T/2.08",
+   "end": "15:00",
+   "room": "T/2.08 (Trevithick)",
    "weight": "8%"
+  },
+  {
+   "mod": "EN2750",
+   "title": "C++ programming test",
+   "weight": "80%",
+   "kind": "exam",
+   "note": "In the lab. Design, write, test and debug a program from scratch.",
+   "date": "2027-01-15",
+   "start": "15:10",
+   "end": "17:00",
+   "room": "T/2.06, T/2.08 (Trevithick)"
+  },
+  {
+   "mod": "EN2090",
+   "title": "Exam (2 hours)",
+   "date": "2027-01-18",
+   "start": "13:30",
+   "end": "15:30",
+   "room": "Muller Hall, All Nations Centre",
+   "kind": "exam",
+   "weight": "80%",
+   "note": "Weight assumed: the rest of the module after the 20% coursework."
   },
   {
    "mod": "SAS",
    "title": "Exam (90 min)",
-   "week": "2027-01-18",
    "weight": "64%",
    "kind": "exam",
-   "tbc": true,
-   "note": "January assessment period, 18 to 29 Jan. Three compulsory questions."
+   "note": "Three compulsory questions.",
+   "date": "2027-01-20",
+   "start": "09:00",
+   "end": "10:30",
+   "room": "Utilita Arena"
   },
   {
    "mod": "EN2712",
@@ -349,7 +364,7 @@
    "name": "Engineering Mathematics 2",
    "credits": 10,
    "sem": "Autumn",
-   "split": "Coursework 20% · rest not known yet"
+   "split": "Coursework 20% · January exam (likely 80%)"
   }
  ]
 }
