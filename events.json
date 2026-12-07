@@ -19,6 +19,14 @@
    "note": "Assignment 1 handed in at the lab. Quiz 1 this week."
   },
   {
+   "mod": "SAS",
+   "title": "Class test 2 (25 min)",
+   "date": "2026-11-04",
+   "weight": "12%",
+   "kind": "test",
+   "note": "In the Wednesday morning Signals slot."
+  },
+  {
    "mod": "EN2750",
    "title": "In-lab test T2",
    "date": "2026-11-04",
@@ -27,14 +35,6 @@
    "weight": "5%",
    "kind": "test",
    "note": "Assignment 2 handed in at the lab. Quiz 2 this week."
-  },
-  {
-   "mod": "SAS",
-   "title": "Class test 2 (25 min)",
-   "date": "2026-11-04",
-   "weight": "12%",
-   "kind": "test",
-   "note": "In the Wednesday morning Signals slot."
   },
   {
    "mod": "EN2712",
@@ -146,12 +146,30 @@
    "tbc": true
   },
   {
+   "mod": "EN2712",
+   "title": "Lab",
+   "date": "2026-12-08",
+   "start": "09:00",
+   "end": "10:50",
+   "kind": "lab",
+   "room": "E/-1.17, Queen's Buildings East"
+  },
+  {
    "mod": "SAS",
    "title": "Class test 3 (25 min)",
    "date": "2026-12-09",
    "kind": "test",
-   "note": "Moved to week 10. Assumed to be in the Wednesday morning Signals slot. Last class test.",
-   "weight": "12%"
+   "note": "Moved to week 10. Last class test. Time and room from TimeEdit.",
+   "weight": "12%",
+   "start": "09:00",
+   "room": "2.09"
+  },
+  {
+   "mod": "EN2713",
+   "title": "Test 2: Laplace and time-domain response (30 min)",
+   "kind": "test",
+   "date": "2026-12-16",
+   "weight": "10%"
   },
   {
    "mod": "EN2750",
@@ -162,13 +180,6 @@
    "weight": "5%",
    "kind": "test",
    "note": "Hand in Assignment 5 at the lab. Quiz 5 this week."
-  },
-  {
-   "mod": "EN2713",
-   "title": "Test 2: Laplace and time-domain response (30 min)",
-   "kind": "test",
-   "date": "2026-12-16",
-   "weight": "10%"
   },
   {
    "mod": "DESIGN",
@@ -303,42 +314,42 @@
    "name": "Electric Power Systems",
    "credits": 20,
    "sem": "Autumn + Spring",
-   "split": "Five online lab tests 40% (9, 8, 8, 8, 7) \u00b7 Spring exam 60%"
+   "split": "Five online lab tests 40% (9, 8, 8, 8, 7) · Spring exam 60%"
   },
   {
    "mod": "EN2713",
    "name": "Electronic Circuit Design",
    "credits": 20,
    "sem": "Autumn + Spring",
-   "split": "Two 30-min class tests 20% \u00b7 Lab portfolio 20% \u00b7 Spring exam 60%"
+   "split": "Two 30-min class tests 20% · Lab portfolio 20% · Spring exam 60%"
   },
   {
    "mod": "DESIGN",
    "name": "Group Design Project",
    "credits": 20,
    "sem": "Autumn + Spring",
-   "split": "Progress presentations 20% \u00b7 Design assignments 20% \u00b7 ELA test 15% \u00b7 Group demo 20% \u00b7 Report 25%"
+   "split": "Progress presentations 20% · Design assignments 20% · ELA test 15% · Group demo 20% · Report 25%"
   },
   {
    "mod": "SAS",
    "name": "Signals and Systems for Communications",
    "credits": 10,
    "sem": "Autumn",
-   "split": "Three 25-min class tests 36% \u00b7 January exam 64%"
+   "split": "Three 25-min class tests 36% · January exam 64%"
   },
   {
    "mod": "EN2750",
    "name": "Programming for Engineering",
    "credits": 10,
    "sem": "Autumn",
-   "split": "Four lab demos 20% \u00b7 Week 12 C++ test 80%"
+   "split": "Four lab demos 20% · Week 12 C++ test 80%"
   },
   {
    "mod": "EN2090",
    "name": "Engineering Mathematics 2",
    "credits": 10,
    "sem": "Autumn",
-   "split": "Coursework 20% \u00b7 rest not known yet"
+   "split": "Coursework 20% · rest not known yet"
   }
  ]
 }
