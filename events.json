@@ -5,7 +5,10 @@
   "EN2712": "Electric Power Systems",
   "EN2713": "Electronic Circuit Design",
   "EN2090": "Engineering Mathematics 2",
-  "DESIGN": "Group Design Project"
+  "DESIGN": "Group Design Project",
+  "EN2058": "Control Engineering",
+  "EN2076": "Fields, Waves and Transmission Lines",
+  "EN2081": "Microcontroller Applications and Embedded Design"
  },
  "events": [
   {
@@ -333,6 +336,24 @@
    "title": "Exam (2 hours)",
    "when": "Summer assessment period",
    "weight": "60%"
+  },
+  {
+   "mod": "EN2058",
+   "title": "Exam (if it has one)",
+   "when": "Summer assessment period, TBC",
+   "weight": ""
+  },
+  {
+   "mod": "EN2076",
+   "title": "Exam (if it has one)",
+   "when": "Summer assessment period, TBC",
+   "weight": ""
+  },
+  {
+   "mod": "EN2081",
+   "title": "Exam (if it has one)",
+   "when": "Summer assessment period, TBC",
+   "weight": ""
   }
  ],
  "key": [
@@ -377,6 +398,27 @@
    "credits": 10,
    "sem": "Autumn",
    "split": "Coursework 20% · January exam (likely 80%)"
+  },
+  {
+   "mod": "EN2058",
+   "name": "Control Engineering",
+   "credits": 10,
+   "sem": "Spring",
+   "split": "Not known yet (Learning Central opens 1 Feb 2027)"
+  },
+  {
+   "mod": "EN2076",
+   "name": "Fields, Waves and Transmission Lines",
+   "credits": 10,
+   "sem": "Spring",
+   "split": "Not known yet (Learning Central opens 1 Feb 2027)"
+  },
+  {
+   "mod": "EN2081",
+   "name": "Microcontroller Applications and Embedded Design",
+   "credits": 10,
+   "sem": "Spring",
+   "split": "Not known yet (Learning Central opens 1 Feb 2027)"
   }
  ]
 }
